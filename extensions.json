@@ -28,5 +28,15 @@
     "description": "Tasks inherit their due date from the day row or parent task they're filed under",
     "author": "Art Currim",
     "url": "https://github.com/archurhh/inherit-due-dates"
+  },
+  {
+    "id": "paste-file-link",
+    "version": "0.3.0",
+    "download_url": "https://github.com/archurhh/paste-file-link/releases/download/paste-file-link-v0.3.0/paste-file-link.bkext.zip",
+    "sha256": "1f9ae54df5daf5b65d002d31e4c86ce172a51bb3ac48c592d1a6891cc5768754",
+    "min_api_version": "0.78.0",
+    "description": "Paste a file path copied from Finder as a link, or link selected text to it (Option-Command-V)",
+    "author": "Art Currim",
+    "url": "https://github.com/archurhh/paste-file-link"
   }
 ]
